@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Budget Tracker - Overview</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-page="overview">
+    <div class="header-div">
+        <h1>Budget Tracker</h1>
+
+        <div class="button-div">
+            <a href="index.html" class="add-expense-button">Add new expense</a>
+            <button class="export-button">Export</button>
+            <button class="import-button">Import</button>
+        </div>
+    </div>
+
+    <div>
+        <div class="summary-box total">
+            <p class="summary-label"> Total spending</p>
+            <p class="summary-amount">CHF 0.00</p>
+        </div>
+
+        <div class="recurring-split">
+            <div class="summary-box recurring-month">
+                <p class="summary-label">Recurring (per month)</p>
+                <p class="summary-amount">CHF 0.00</p>
+            </div>
+
+            <div class="summary-box recurring-year">
+                <p class="summary-label">Recurring (per year)</p>
+                <p class="summary-amount">CHF 0.00</p>
+            </div>
+        </div>
+
+        <div class="summary-box onetime">
+            <p class="summary-label"> One-time Spending</p>
+            <p class="summary-amount">CHF 0.00</p>
+        </div>
+    </div>
+
+    <div class="category-breakdown">
+        <h2>Spending by Category</h2>
+        <div class="category-breakdown-list"></div>
+    </div>
+
+    <div class="recent-expenses">
+        <h2>Recent Expenses</h2>
+        <div class="recent-expenses-list"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,213 @@
+* {
+    /*the entire page styles here*/
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f5f5;
+    padding: 20px;
+}
+
+.header-div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+h1 {
+    font-size: 36px;
+    color: #333;
+    margin: 0;
+}
+
+.button-div {
+    display: flex;
+    gap: 10px;
+}
+
+.export-button, .import-button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    color: white;
+}
+
+.export-button {
+    background-color: green;
+}
+
+.import-button {
+    background-color: blue;
+}
+
+.summary-box {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 30px;
+    padding: 30px;
+    border-radius: 10px;
+    color: white;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.total {
+    background-color: #3b82f6;
+}
+
+.recurring {
+    background-color: green;
+}
+
+.onetime {
+    background-color: purple;
+}
+
+.summary-label {
+    font-size: 18px;
+    opacity: 0.9;
+    margin-bottom: 5px;
+}
+
+.summary-amount {
+    font-size: 32px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.add-expense-form {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+}
+
+h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 24px;
+    color: #333;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #333;
+    font-size: 14px;
+}
+
+input[type="number"], input[type="text"], select {
+    
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+#amount {
+    color: white;
+    background-color: red;
+    font-size: 18px;
+}
+
+#description {
+    width: 100%;
+}
+
+.radio-button {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 15px;
+}
+
+.add-expense {
+    width: 100%;
+    padding: 12px;
+    background-color: #3b82f6;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.add-expense:hover {
+    background-color: #2563eb;
+}
+
+.category-breakdown, .recent-expenses {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}
+
+.row-right {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.delete-expense {
+    border: none;
+    border-radius: 5px;
+    padding: 6px 10px;
+    cursor: pointer;
+    background: #ef4444;
+    color: white;
+    font-size: 12px;
+}
+
+.overview-button {
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 14px;
+    color: white;
+    background-color: #eb165d;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.add-expense-button {
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 14px;
+    color: white;
+    background-color: #eb165d;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.recurring-split {
+  display: flex;
+  gap: 20px;
+  
+}
+
+.recurring-split .summary-box {
+  flex: 1; /* makes them half/half */
+  background-color: green;
+}
+

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Budget Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header section for the title, export and import button -->
+    <!-- TODO add an "add expense" button for adding expenses -->
+    <!-- TODO add an "see resume" button to see the resume per month, per year etc.. -->
+    <div class="header-div">
+        <h1>
+            Budget Tracker
+        </h1>
+        <div class="button-div">
+            <a href="overview.html" class="overview-button">Budget Overview</a>
+            <button class="export-button">Export</button>
+            <button class="import-button">Import</button>
+        </div>
+    </div>
+    <!-- Total spending, recurring and one-time spending boxes -->
+    <div>
+        <div class="summary-box total">
+            <p class="summary-label"> Total spending</p>
+            <p class="summary-amount">CHF 0.00</p>
+        </div>
+        <div class="recurring-split">
+            <div class="summary-box recurring-month">
+                <p class="summary-label">Recurring (per month)</p>
+                <p class="summary-amount">CHF 0.00</p>
+            </div>
+
+            <div class="summary-box recurring-year">
+                <p class="summary-label">Recurring (per year)</p>
+                <p class="summary-amount">CHF 0.00</p>
+            </div>
+        </div>
+
+        <div class="summary-box onetime">
+            <p class="summary-label"> One-time Spending</p>
+            <p class="summary-amount">CHF 0.00</p>
+        </div>
+    </div>
+    <!-- Add expenses FORM -->
+    <!-- categories are : Food, transport, house, insurance, car, sport, TODO : add more categories -->
+     <div class="add-expense-form">
+        <h2>Add Expense</h2>
+        <label for="amount">Amount</label>
+        <input type="number" id="amount">
+
+        <label for="category">Category</label>
+        <select id="category">
+            <option>Food</option>
+            <option>House</option>
+            <option>Insurance</option>
+            <option>Parking</option>
+            <option>Phone</option>
+            <option>Car</option>
+            <option>Sport</option>
+            <option>School</option>
+            <option>Pocket money</option>
+            <option>Holidays</option>
+            <option>Public Transport</option>
+            <option>Clothes</option>
+            <option>Events</option>
+            <option>Other</option>
+        </select>
+
+        <label for="payer">Paid by</label>
+        <select id="payer">
+            <option>Leonard</option>
+            <option>Sarah</option>
+            <option>Viviane</option>
+            <option>Eric</option>
+        </select>
+
+
+        <!-- TODO : add for example in the sport category, to be able to choose from a person than, or for cars which car, house which one etc...-->
+        <div class="radio-button">
+            <label>
+                <input type="radio" name="expense-type" value="One-time"> One-time
+            </label>
+            <label>
+                <input type="radio" name="expense-type" value="Monthly"> Per month
+            </label>
+            <label>
+                <input type="radio" name="expense-type" value="Yearly"> Per year
+            </label>
+        </div>
+
+        <label for="description">Description (optional)</label>
+        <input type="text" id="description" placeholder="What was this for?">
+
+        <button class="add-expense">Add Expense</button>
+     </div>
+
+     <!-- Section spending by category -->
+
+    <div class="category-breakdown">
+        <h2>Spending by Category</h2>
+        <div class="category-breakdown-list">
+            <!-- Autofilled using javascript-->
+             <body data-page="add">
+        </div>
+    </div>
+
+     <!-- Section Recent Expenses -->
+    <div class="recent-expenses">
+        <h2>Recent Expenses</h2>
+        <div class="recent-expenses-list">
+            <!-- Autofilled using javascript-->
+             <body data-page="add">
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
